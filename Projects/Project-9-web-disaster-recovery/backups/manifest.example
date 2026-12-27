@@ -1,0 +1,11 @@
+{
+  "application": "Project 9 Nginx Web Application",
+  "version": "v1.0",
+  "backup_timestamp": "YYYY-MM-DDTHH:MM:SSZ",
+  "files": [
+    {
+      "path": "index.html",
+      "sha256": "REPLACE_WITH_ACTUAL_SHA256"
+    }
+  ]
+}
