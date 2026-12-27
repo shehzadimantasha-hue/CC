@@ -1,0 +1,42 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+terraform.tfvars
+*.tfvars
+*.tfplan
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# AWS credentials and secrets
+.aws/
+.env
+.env.*
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+secrets/
+
+# Ansible
+*.retry
+vault-password.txt
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Generated backups and archives
+*.tar
+*.tar.gz
+*.zip
+
+# Temporary files
+*.log
+.DS_Store
