@@ -40,3 +40,7 @@ Deployment, backup, disaster recovery, verification, and cleanup instructions wi
 
 ## 7. Evidence and Final Report
 Screenshots and the final PDF report will be added after implementation and testing.
+
+## Security Documentation
+
+Security controls, credential handling, Terraform state protection, S3 backup privacy, and checksum verification practices are documented in [docs/security.md](docs/security.md).
