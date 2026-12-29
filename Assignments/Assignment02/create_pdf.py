@@ -102,12 +102,10 @@ section(
 
 section(
     "8. Cleanup",
-    "After completing testing and saving the required evidence, "
-    "Terraform destroy will be used to remove AWS resources. "
-    "The final cleanup screenshots and Terraform state verification "
-    "will be added after cleanup is completed."
+"All 15 AWS resources were successfully destroyed using Terraform. "
+"The Terraform state was verified empty, and the AWS console was checked "
+"to confirm that the assignment instances were removed."
 )
-
 section(
     "9. Conclusion",
     "This assignment provided practical experience with Terraform, AWS EC2, "
